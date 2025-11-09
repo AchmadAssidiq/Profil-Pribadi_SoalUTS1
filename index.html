@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        scroll-behavior: smooth;
+      }
+      section {
+        scroll-margin-top: 80px;
+      }
+      .hero img {
+        width: 180px;
+        border-radius: 50%;
+        border: 4px solid #d0a209;
+      }
+      footer i {
+        margin: 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero text-center p-5 bg-primary text-white">
+      <div class="container">
+        <img src="img/pp.jpg" alt="Foto Profil" />
+        <h1 class="fw-bold">Achmad Assidiq Lasawali</h1>
+        <p class="lead mb-4">Mahasiswa | Web Developer | Game Developer</p>
+        <a href="#contact" class="btn btn-warning btn-lg">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="p-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-4">About Me</h2>
+        <p class="lead">
+          Perkenalkan, saya Achmad Assidiq Lasawali, mahasiswa Program Studi
+          Pendidikan Sistem dan Teknologi Informasi (PSTI) angkatan 2024. Saya
+          tertarik pada dunia teknologi, pemrograman web, dan pengembangan
+          sistem berbasis digital. Saya percaya bahwa teknologi dapat menjadi
+          sarana untuk membantu banyak orang, dan karena itu saya terus berusaha
+          mengasah kemampuan dalam bidang web development serta eksplorasi
+          berbagai framework modern. Di luar kegiatan akademik, saya juga senang
+          belajar mandiri, berkolaborasi dengan teman, dan mencoba hal-hal baru
+          yang menantang kreativitas.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="p-5 bg-light">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">My Projects</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/dragon.png" class="card-img-top" alt="Project 1" />
+              <div class="card-body">
+                <h5 class="card-title">Escape Dragon</h5>
+                <p class="card-text">
+                  Membuat minigame tentang kabur dari naga menggunakan Scratch.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="img/kalkulator.png"
+                class="card-img-top"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Kalkulator Mini</h5>
+                <p class="card-text">
+                  Membuat Kalkulator mini dengan beberapa opetaor logika untuk
+                  kakak tingkat.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/lift.png" class="card-img-top" alt="Project 3" />
+              <div class="card-body">
+                <h5 class="card-title">Simulasi Lift</h5>
+                <p class="card-text">
+                  Membuat simulasi Lift beserta tampilannya, dan cara kerja lift
+                  nya.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/tong.jpg" class="card-img-top" alt="Project 4" />
+              <div class="card-body">
+                <h5 class="card-title">Tempat Sampah Otomatis</h5>
+                <p class="card-text">
+                  Membuat tempat sampah sortir otomatis sampah organik dan
+                  non-organik.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="p-5 bg-primary-subtle">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">Contact Me</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  class="form-control"
+                  placeholder="Enter your name"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="name@example.com"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  id="message"
+                  rows="3"
+                  class="form-control"
+                  placeholder="Write something..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/yfC5n6zna1g"
+                title="Video pilihan"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="p-4 text-center bg-light">
+      <div class="mb-2">
+        <a href="#" class="text-dark"><i class="bi bi-instagram fs-4"></i></a>
+        <a href="#" class="text-dark"><i class="bi bi-facebook fs-4"></i></a>
+        <a href="#" class="text-dark"><i class="bi bi-linkedin fs-4"></i></a>
+      </div>
+      <p class="mb-0">© Achmad Assidiq | All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("name").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const message = document.getElementById("message").value.trim();
+
+          if (!name || !email || !message) {
+            alert("Tolong isi terlebih dahulu sebelum mengirim.");
+          } else {
+            alert("Terimakasi :)");
+            this.reset();
+          }
+        });
+    </script>
+  </body>
+</html>
